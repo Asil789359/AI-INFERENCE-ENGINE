@@ -1,0 +1,4 @@
+tflite-runtime
+onnxruntime
+numpy
+matplotlib
